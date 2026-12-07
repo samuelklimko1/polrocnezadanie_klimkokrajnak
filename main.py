@@ -56,14 +56,12 @@ def main():
 
             pygame.draw.rect(screen, color, rect, border_radius=8)
 
-            # Ikona
             image = icons[name]
             image_rect = image.get_rect(
                 center=(rect.centerx, rect.y + 60)
             )
             screen.blit(image, image_rect)
 
-            # Názov testu
             label = button_font.render(name, True, "white")
             label_rect = label.get_rect(
                 center=(rect.centerx, rect.y + 120)
