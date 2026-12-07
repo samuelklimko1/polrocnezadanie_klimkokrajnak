@@ -7,16 +7,16 @@ def main():
     pygame.display.set_caption("Human benchmark - Klimko, Krajňák")
     clock = pygame.time.Clock()
 
-    title_font = pygame.font.Font(None, 48)
-    button_font = pygame.font.Font(None, 32)
+    title_font = pygame.font.Font("Poppins-Bold.ttf", 40)
+    button_font = pygame.font.Font("Poppins-Medium.ttf", 24)
     title = title_font.render("Human benchmark", True, "white")
     title_rect = title.get_rect(center=(320, 55))
 
     buttons = [
-        ("Rýchlosť reakcie", pygame.Rect(160, 105, 320, 46)),
-        ("Rýchlosť písania", pygame.Rect(160, 163, 320, 46)),
-        ("Číselná pamäť", pygame.Rect(160, 221, 320, 46)),
-        ("Sekvenčná pamäť", pygame.Rect(160, 279, 320, 46)),
+        ("Rýchlosť reakcie", pygame.Rect(50, 105, 260, 110)),
+        ("Rýchlosť písania", pygame.Rect(330, 105, 260, 110)),
+        ("Číselná pamäť", pygame.Rect(50, 235, 260, 110)),
+        ("Sekvenčná pamäť", pygame.Rect(330, 235, 260, 110)),
     ]
     selected = None
 
@@ -38,8 +38,14 @@ def main():
 
         for name, rect in buttons:
             color = (55, 67, 87)
+
+            # Hover efekt
+            if rect.collidepoint(pygame.mouse.get_pos()):
+                color = (80, 95, 120)
+
             if name == selected:
                 color = (51, 97, 158)
+
             pygame.draw.rect(screen, color, rect, border_radius=6)
 
             label = button_font.render(name, True, "white")
