@@ -2,6 +2,9 @@
 
 Návrh Pygame hry inšpirovanej Human Benchmarkom. Štyri testy sa dajú hrať samostatne alebo za sebou.
 
+
+Prototyp zobrazuje menu so štyrmi disciplínami. Kliknutím zvýrazníš vybranú disciplínu. Okno zavrieš klávesom Esc.
+
 ## Postreh a písanie
 
 ![Rozsvietené tlačidlo so stopkami a klávesnica](./images/reflex-typing.png)

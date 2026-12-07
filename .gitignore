@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+records.sqlite3*
+classmates.json
