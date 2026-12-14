@@ -1,9 +1,6 @@
 # Reflex & Memory
 
-Návrh Pygame hry inšpirovanej Human Benchmarkom. Štyri testy sa dajú hrať samostatne alebo za sebou.
-
-
-Prototyp zobrazuje menu so štyrmi disciplínami. Kliknutím zvýrazníš vybranú disciplínu. Okno zavrieš klávesom Esc.
+Hra v Pygame inšpirovaná Human Benchmarkom. Zatiaľ sa dá hrať **Rýchlosť reakcie**. Ostatné tri disciplíny sa v menu po kliknutí iba zvýraznia.
 
 ## Postreh a písanie
 
@@ -21,4 +18,4 @@ Prototyp zobrazuje menu so štyrmi disciplínami. Kliknutím zvýrazníš vybran
 
 ## Výsledky
 
-Po teste uvidíš skóre, osobný rekord a percentil, ak sú dostupné výsledky spolužiakov. **85. percentil** znamená, že si dorovnal alebo prekonal 85 % porovnávacích výsledkov.
+Do budúcna plánujeme osobný rekord a percentil podľa výsledkov spolužiakov. **85. percentil** znamená, že si dorovnal alebo prekonal 85 % porovnávacích výsledkov.
