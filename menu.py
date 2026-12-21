@@ -1,6 +1,7 @@
 import pygame
 
 from reaction import reaction_game
+from number_memory import number_memory_game
 from sequence import sequence_game
 from typing_game import typing_game
 from ui import draw_text
@@ -26,6 +27,7 @@ def menu(screen, title_font, button_font, small_font, score_font):
     games = {
         "Rýchlosť reakcie": reaction_game,
         "Rýchlosť písania": typing_game,
+        "Číselná pamäť": number_memory_game,
         "Sekvenčná pamäť": sequence_game,
     }
 
